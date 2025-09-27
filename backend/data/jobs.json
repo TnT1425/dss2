@@ -1,0 +1,22 @@
+[
+  {
+    "position": "Software Engineer",
+    "skills": {
+      "communication": 0.8,
+      "teamwork": 0.85,
+      "problem_solving": 0.9,
+      "time_management": 0.75,
+      "adaptability": 0.7
+    }
+  },
+  {
+    "position": "Sales Executive",
+    "skills": {
+      "communication": 0.9,
+      "negotiation": 0.85,
+      "stress_management": 0.8,
+      "teamwork": 0.75,
+      "presentation": 0.7
+    }
+  }
+]

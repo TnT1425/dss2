@@ -1,0 +1,23 @@
+[
+  {
+    "skill": "communication",
+    "questions": [
+      "Bạn có tự tin khi trình bày ý tưởng không?",
+      "Bạn có thường xuyên chủ động trao đổi với đồng nghiệp/giảng viên không?"
+    ]
+  },
+  {
+    "skill": "teamwork",
+    "questions": [
+      "Bạn thường phối hợp tốt khi làm việc nhóm?",
+      "Khi có mâu thuẫn, bạn tìm giải pháp chung thay vì tránh né?"
+    ]
+  },
+  {
+    "skill": "problem_solving",
+    "questions": [
+      "Khi gặp vấn đề khó, bạn thường bình tĩnh phân tích?",
+      "Bạn có hay tìm nhiều giải pháp thay thế trước khi chọn một?"
+    ]
+  }
+]
